@@ -1,0 +1,13 @@
+# Virtual environment (recreated from requirements.txt)
+.venv/
+
+# Secrets: real passwords stay on this PC only
+.env
+
+# Generated data: ignore everything inside data/, but keep the folder
+data/*
+!data/.gitkeep
+
+# Python and pytest cache (created automatically)
+__pycache__/
+.pytest_cache/
