@@ -4,7 +4,7 @@ A data pipeline for a fictional bank: Python generates customers, accounts and
 transactions, real exchange rates come from BNR (XML) and the Frankfurter API (JSON),
 and PostgreSQL turns the raw data into clean tables for analysis.
 
-> Status: in progress (Phase 1 – setup and design)
+> Status: in progress (Phase 1 – setup and design, planned completion January 2027)
 
 ## Architecture
 
@@ -40,7 +40,7 @@ _More steps will be added as the pipeline grows._
 ## Project status
 
 - [x] Phase 1 · S1 – Repo, folder structure, Python environment
-- [ ] Phase 1 · S2 – Schema design + ERD
+- [ ] Phase 1 · S2 – Schema design + ERD (in progress)
 - [ ] Phase 1 · S3 – Migrations
 - [ ] Phase 2 – Source data
 - [ ] Phase 3 – Loading
