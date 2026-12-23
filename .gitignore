@@ -11,3 +11,7 @@ data/*
 # Python and pytest cache (created automatically)
 __pycache__/
 .pytest_cache/
+
+
+# Personal learning notes (kept on this PC only)
+LEARNINGS.md
