@@ -49,3 +49,15 @@
 | city | TEXT | profile / segmentation |
 | customer_type | TEXT | profile / segmentation (individual / business) |
 | customer_since | DATE | profile / segmentation |
+
+### accounts – columns
+| Column | Type | Why (question number, or "identity") |
+|---|---|---|
+| account_id | INT GENERATED ALWAYS AS IDENTITY | identity |
+| customer_id | INT | 5 |
+| account_number | TEXT | identity |
+| account_type | TEXT | segmentation |
+| currency | CHAR(3) | 2,4,5 |
+| opened_on | DATE | 8, segmentation |
+| status | TEXT | 7, segmentation |
+| balance | NUMERIC(15,2) | displayed to users; checked against transactions by reconciliation |
