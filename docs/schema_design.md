@@ -61,3 +61,19 @@
 | opened_on | DATE | 8, segmentation |
 | status | TEXT | 7, segmentation |
 | balance | NUMERIC(15,2) | displayed to users; checked against transactions by reconciliation |
+
+
+### transactions – columns
+| Column | Type | Why (question number, or "identity") |
+|---|---|---|
+| transaction_id | BIGINT GENERATED ALWAYS AS IDENTITY | identity |
+| account_id | INT | link to the account; questions 1, 6, 7, 8 |
+| occurred_at | TIMESTAMPTZ | 6,7,8 |
+| amount |  NUMERIC(15,2) | 1,2,7,8 |
+| currency | CHAR(3) | 2,4 |
+| transaction_type | TEXT | checks the amount's sign; reports by typ  |
+| country | CHAR(2) | 3 (ISO code, e.g. `RO`, `DE`) |
+| status | TEXT | 9 |
+| decline_reason | TEXT | 9 |
+| channel | TEXT | fraud patterns (question 6); profile |
+| merchant_category | TEXT | fraud |
